@@ -3,6 +3,21 @@ entries:
   luna-multiplayer:
   - apiVersion: v2
     appVersion: 0.1.0
+    created: "2026-12-18T00:06:32.087216902Z"
+    description: Luna Multiplayer Server, the multiplayer mod server for Kerbal Space
+      Program
+    digest: 8eab82104c935ce86b4e722d2beaa5ebcb9d0011295dc483c969e240372cfd35
+    home: https://github.com/omelette-gay/luna-multiplayer-helm-chart
+    name: luna-multiplayer
+    sources:
+    - https://github.com/omelette-gay/luna-multiplayer-helm-chart
+    - https://github.com/LunaMultiplayer/LunaMultiplayer
+    type: application
+    urls:
+    - https://github.com/omelette-gay/luna-multiplayer-helm-chart/releases/download/luna-multiplayer-2.0.1/luna-multiplayer-2.0.1.tgz
+    version: 2.0.1
+  - apiVersion: v2
+    appVersion: 0.1.0
     created: "2026-11-02T23:52:38.095123678Z"
     description: Luna Multiplayer Server, the multiplayer mod server for Kerbal Space
       Program
@@ -46,4 +61,4 @@ entries:
     urls:
     - https://github.com/omelette-gay/luna-multiplayer-helm-chart/releases/download/luna-multiplayer-1.0.0/luna-multiplayer-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-02T23:52:38.095136442Z"
+generated: "2026-12-18T00:06:32.087226296Z"
